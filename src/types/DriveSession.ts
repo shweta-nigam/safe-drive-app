@@ -1,12 +1,13 @@
-export interface DriveSession {
-  startTime: number;
-  endTime?: number;
-
-  harshBrakes: number;
-  harshAccelerations: number;
+export interface DriveStats {
+  trips: number;
+  harshBraking: number;
+  harshAcceleration: number;
   sharpTurns: number;
   phoneHandling: number;
-  deviceMovement: number;
+}
 
+export interface DriveSession {
   score: number;
+  duration: number;
+  stats: DriveStats;
 }

@@ -1,7 +1,13 @@
 import { Stack } from "expo-router";
+import {
+  DriveProvider,
+} from "../context/DriveContext";
+
 
 export default function RootLayout() {
   return (
+
+    <DriveProvider>
     <Stack screenOptions={{
       headerShown:false
     }}>
@@ -26,5 +32,6 @@ export default function RootLayout() {
         }}
       />
     </Stack>
+    </DriveProvider>
   )
 }
